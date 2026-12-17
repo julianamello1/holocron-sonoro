@@ -205,9 +205,6 @@ Cena: Anakin's betrayal, The Jedi Purge
 - **Silêncio:** frames sem energia viram colunas zero no chroma e aparecem como linhas uniformes em `M`, e o score fica abaixo de 1 mesmo com o áudio idêntico.
 - **O chroma ignora ritmo e timbre.**
 
-![Silêncio no chroma](docs/img/8_silencio_linhas_uniformes.png)
-
-*(Figuras ilustrativas geradas com música sintética.)*
 
 **Ideias para continuar:** comparar com as 12 rotações do chroma (robustez ao tom), alinhamento temporal (DTW) para variações de andamento, um limiar de score e margem para declarar resultado incerto, e NMF para separar música de diálogo.
 
